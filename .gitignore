@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+*.app/
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.m4v
+*.mkv
+*.xcuserstate
+xcuserdata/

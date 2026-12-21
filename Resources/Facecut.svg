@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0.25" y2="1">
+      <stop stop-color="#353937"/><stop offset="1" stop-color="#161817"/>
+    </linearGradient>
+    <linearGradient id="shirt" x2="0" y2="1">
+      <stop stop-color="#ffdf83"/><stop offset="1" stop-color="#ffa840"/>
+    </linearGradient>
+    <pattern id="tiles" width="136" height="136" patternUnits="userSpaceOnUse">
+      <path fill="#fff" opacity=".13" d="M0 0h68v68H0zm68 68h68v68H68z"/>
+    </pattern>
+    <clipPath id="square"><rect x="97" y="97" width="830" height="830" rx="191"/></clipPath>
+  </defs>
+  <g clip-path="url(#square)">
+    <rect width="1024" height="1024" fill="url(#plate)"/>
+    <path fill="url(#tiles)" d="M512 0h512v1024H512z"/>
+    <path fill="url(#shirt)" d="M156 947v-48c0-143 116-220 266-239v-57h180v57c150 19 266 96 266 239v48z"/>
+    <path fill="none" stroke="#fff8eb" stroke-width="45" d="M286 492v-38a226 226 0 01452 0v38"/>
+    <g fill="#fff8eb">
+      <rect x="244" y="441" width="90" height="155" rx="41"/>
+      <rect x="690" y="441" width="90" height="155" rx="41"/>
+    </g>
+    <rect x="362" y="309" width="300" height="342" rx="150" fill="#ffda77" stroke="#242624" stroke-width="16"/>
+  </g>
+  <rect x="98" y="98" width="828" height="828" rx="190" fill="none" stroke="#111" opacity=".18" stroke-width="3"/>
+</svg>
