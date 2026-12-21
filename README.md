@@ -6,7 +6,8 @@ Facecut runs locally on an Apple silicon Mac. It uses the person segmentation mo
 
 ![Example of a presenter wearing headphones layered over gameplay in the lower left](docs/gameplay.png)
 
-*The intended look after compositing in an editor. *
+*The intended look after compositing in an editor.*
+
 ## Set up on a Mac
 
 You need macOS 14 or newer, an M-series Mac, and recent Apple Command Line Tools with Swift 5.9 or newer. To install the tools, open Terminal and run `xcode-select --install`. Wait for installation to finish. Skip that step if you already have the tools.
